@@ -7,7 +7,7 @@
 //   ./remind list
 //   ./remind done "2"
 //   ./remind delete "2"
-//   ./remind watch        (checks for due tasks and notifies you)
+//   ./remind watch        (checks for due tasks and notifies me)
 //   ./remind install      (macOS: start "watch" automatically at login)
 //   ./remind uninstall    (macOS: stop auto-starting)
 
